@@ -1,0 +1,9 @@
+{
+  "name": "flux",
+  "displayName": "Flux • Квантовый преобразователь",
+  "version": "0.2.1",
+  "author": "Flux PvP",
+  "description": "Конвертация от 1:1 до 1:5. Нажмите на построенный блок для настройки.",
+  "minGameVersion": "160.8",
+  "iosCompatible": true
+}
