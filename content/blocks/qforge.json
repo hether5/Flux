@@ -1,0 +1,28 @@
+{
+  "type": "Block",
+  "name": "Квантовый преобразователь",
+  "description": "Нажмите для выбора ресурсов и маршрута. 6 ед. энергии за 1 входной предмет, выход от 1 до 5. Фильтруйте подачу с лент.",
+  "size": 3,
+  "health": 5000,
+  "update": true,
+  "sync": true, "solid": true,
+  "destructible": true,
+  "hasItems": true,
+  "acceptsItems": true,
+  "itemCapacity": 100000,
+  "separateItemCapacity": false,
+  "hasPower": true,
+  "consumesPower": true,
+  "canOverdrive": false,
+  "consumes": {
+    "power": 1
+  },
+  "category": "crafting",
+  "requirements": [
+    "copper/200",
+    "lead/200",
+    "silicon/100",
+    "graphite/50"
+  ],
+  "alwaysUnlocked": true
+}
